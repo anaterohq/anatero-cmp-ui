@@ -10,9 +10,10 @@ plugins {
     id("com.anatero") version "2.5.0-2"
 }
 
-rootProject.name = "anatero-cmp-fluid"
+rootProject.name = "anatero-cmp-ui"
 
 include(":fluid")
+include(":motion")
 
 val releaseVersion = providers.fileContents(layout.rootDirectory.file("version.properties")).asText.get()
     .lines().single { it.startsWith("version=") }.substringAfter('=').trim()

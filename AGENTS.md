@@ -1,6 +1,6 @@
-# anatero-cmp-fluid
+# anatero-cmp-ui
 
-An Anatero KMP library. Read the README first. The rules every Anatero library follows:
+Two Anatero KMP libraries, `fluid` and `motion`, released together at one version. Read the README first. The rules every Anatero library follows:
 
 - One repo, one version, released from a tag `v<version>` (the `release` workflow publishes to Maven Central, signed).
 - Group `com.anatero.kmp` for a library without Compose, `com.anatero.cmp` with it. The package follows the artifact.
@@ -11,5 +11,6 @@ An Anatero KMP library. Read the README first. The rules every Anatero library f
 
 - Public API needs `explicitApi()` modifiers and KDoc. No other comments.
 - Context parameters are for scopes and other ambient UI context (such as a LookaheadScope, SharedTransitionScope or AnimatedVisibilityScope), never for injected dependencies: those stay constructor parameters. A property that exposes a read-only view of a mutable value uses an explicit backing field.
+- motion's border beam files are adapted MIT code (`NOTICE`): keep the notice when changing them.
 - The public API is recorded in `api/`. After changing it on purpose, run `./gradlew updateKotlinAbi` and commit `api/`; `check` fails on any change that is not recorded.
 - Test: `./gradlew check`.

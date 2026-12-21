@@ -1,0 +1,5 @@
+anatero-cmp-ui
+Copyright 2026 Anatero
+
+motion's border beam (BorderBeam.kt, BorderBeamModifier.kt and the Beam*.kt files) is adapted from work by ismnoiet,
+under the MIT License: see LICENSE-border-beam.

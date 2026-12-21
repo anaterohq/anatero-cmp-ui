@@ -1,0 +1,128 @@
+public final class com/anatero/cmp/motion/BeamConfigurationKt {
+	public static final fun getAuroraBeam ()Ljava/util/List;
+	public static final fun getColorfulBeam ()Ljava/util/List;
+	public static final fun getMonoBeam ()Ljava/util/List;
+	public static final fun getNeonBeam ()Ljava/util/List;
+	public static final fun getSilverBeam ()Ljava/util/List;
+	public static final fun getSpectrumBeam ()Ljava/util/List;
+	public static final fun getSunsetBeam ()Ljava/util/List;
+	public static final fun singleColorBeam-8_81llA (J)Ljava/util/List;
+}
+
+public final class com/anatero/cmp/motion/BeamDirection : java/lang/Enum {
+	public static final field LeftToRight Lcom/anatero/cmp/motion/BeamDirection;
+	public static final field RightToLeft Lcom/anatero/cmp/motion/BeamDirection;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anatero/cmp/motion/BeamDirection;
+	public static fun values ()[Lcom/anatero/cmp/motion/BeamDirection;
+}
+
+public abstract interface class com/anatero/cmp/motion/BeamShape {
+	public static final field Companion Lcom/anatero/cmp/motion/BeamShape$Companion;
+}
+
+public final class com/anatero/cmp/motion/BeamShape$Companion {
+	public final fun getCapsule ()Lcom/anatero/cmp/motion/BeamShape;
+	public final fun getCircle ()Lcom/anatero/cmp/motion/BeamShape;
+	public final fun path (Lkotlin/jvm/functions/Function1;)Lcom/anatero/cmp/motion/BeamShape;
+	public final fun rounded (Ljava/lang/Number;)Lcom/anatero/cmp/motion/BeamShape;
+	public final fun rounded-0680j_4 (F)Lcom/anatero/cmp/motion/BeamShape;
+}
+
+public final class com/anatero/cmp/motion/BeamStyle : java/lang/Enum {
+	public static final field Large Lcom/anatero/cmp/motion/BeamStyle;
+	public static final field Line Lcom/anatero/cmp/motion/BeamStyle;
+	public static final field Small Lcom/anatero/cmp/motion/BeamStyle;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anatero/cmp/motion/BeamStyle;
+	public static fun values ()[Lcom/anatero/cmp/motion/BeamStyle;
+}
+
+public final class com/anatero/cmp/motion/BeamTiming {
+	public static final field $stable I
+	public fun <init> ()V
+	public fun <init> (DDD)V
+	public synthetic fun <init> (DDDILkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1 ()D
+	public final fun component2 ()D
+	public final fun component3 ()D
+	public final fun copy (DDD)Lcom/anatero/cmp/motion/BeamTiming;
+	public static synthetic fun copy$default (Lcom/anatero/cmp/motion/BeamTiming;DDDILjava/lang/Object;)Lcom/anatero/cmp/motion/BeamTiming;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getFade ()D
+	public final fun getLineDuration ()D
+	public final fun getRotateDuration ()D
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anatero/cmp/motion/BorderBeamKt {
+	public static final fun BorderBeam-SGdaT3c (Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/BeamShape;Lcom/anatero/cmp/motion/BeamDirection;ZLjava/util/List;DLcom/anatero/cmp/motion/BeamTiming;Ljava/lang/Double;Landroidx/compose/ui/graphics/Color;JLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+	public static final fun BorderBeam-i0w9Sqc (Lcom/anatero/cmp/motion/BeamStyle;Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/BeamShape;Lcom/anatero/cmp/motion/BeamDirection;ZLjava/util/List;DLcom/anatero/cmp/motion/BeamTiming;Ljava/lang/Double;Landroidx/compose/ui/graphics/Color;JLkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;III)V
+}
+
+public final class com/anatero/cmp/motion/BorderBeamModifierKt {
+	public static final fun BeamSpeed (DLkotlin/jvm/functions/Function2;Landroidx/compose/runtime/Composer;I)V
+	public static final fun borderBeam (Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/BeamShape;Lcom/anatero/cmp/motion/BeamStyle;Lcom/anatero/cmp/motion/BeamDirection;ZLjava/util/List;DLcom/anatero/cmp/motion/BeamTiming;Ljava/lang/Double;Ljava/lang/Float;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun borderBeam$default (Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/BeamShape;Lcom/anatero/cmp/motion/BeamStyle;Lcom/anatero/cmp/motion/BeamDirection;ZLjava/util/List;DLcom/anatero/cmp/motion/BeamTiming;Ljava/lang/Double;Ljava/lang/Float;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+	public static final fun getLocalBeamSpeed ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/anatero/cmp/motion/LoaderShape : java/lang/Enum {
+	public static final field Circle Lcom/anatero/cmp/motion/LoaderShape;
+	public static final field Shield Lcom/anatero/cmp/motion/LoaderShape;
+	public static final field Star Lcom/anatero/cmp/motion/LoaderShape;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public static fun valueOf (Ljava/lang/String;)Lcom/anatero/cmp/motion/LoaderShape;
+	public static fun values ()[Lcom/anatero/cmp/motion/LoaderShape;
+}
+
+public final class com/anatero/cmp/motion/LoaderShapeKt {
+	public static final fun outline-d16Qtg0 (Lcom/anatero/cmp/motion/LoaderShape;J)Landroidx/compose/ui/graphics/Path;
+}
+
+public final class com/anatero/cmp/motion/ReduceMotionKt {
+	public static final fun getLocalReduceMotion ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+}
+
+public final class com/anatero/cmp/motion/ReduceMotion_androidKt {
+	public static final fun systemReducesMotion (Landroidx/compose/runtime/Composer;I)Z
+}
+
+public final class com/anatero/cmp/motion/ShapeLoaderKt {
+	public static final fun ShapeLoader-fZTg4ik (Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/LoaderShape;JJJFILandroidx/compose/runtime/Composer;II)V
+}
+
+public final class com/anatero/cmp/motion/ShimmerColors {
+	public static final field $stable I
+	public synthetic fun <init> (JJLkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun component1-0d7_KjU ()J
+	public final fun component2-0d7_KjU ()J
+	public final fun copy--OWjLjI (JJ)Lcom/anatero/cmp/motion/ShimmerColors;
+	public static synthetic fun copy--OWjLjI$default (Lcom/anatero/cmp/motion/ShimmerColors;JJILjava/lang/Object;)Lcom/anatero/cmp/motion/ShimmerColors;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getBase-0d7_KjU ()J
+	public final fun getShine-0d7_KjU ()J
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/anatero/cmp/motion/ShimmerKt {
+	public static final field ShimmerCycleMillis I
+	public static final field ShimmerSweepMillis I
+	public static final fun ShimmerHost (Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun getLocalShimmerColors ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+	public static final fun shimmer (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;)Landroidx/compose/ui/Modifier;
+	public static synthetic fun shimmer$default (Landroidx/compose/ui/Modifier;Landroidx/compose/ui/graphics/Shape;ILjava/lang/Object;)Landroidx/compose/ui/Modifier;
+}
+
+public final class com/anatero/cmp/motion/ThemeRevealKt {
+	public static final fun ThemeReveal (ZLandroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;II)V
+	public static final fun getLocalThemeRevealOrigin ()Landroidx/compose/runtime/ProvidableCompositionLocal;
+	public static final fun themeRevealOrigin (Landroidx/compose/ui/Modifier;Lcom/anatero/cmp/motion/ThemeRevealOrigin;)Landroidx/compose/ui/Modifier;
+}
+
+public final class com/anatero/cmp/motion/ThemeRevealOrigin {
+	public static final field $stable I
+}
+
