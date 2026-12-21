@@ -1,0 +1,139 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.cmp:motion>
+final enum class com.anatero.cmp.motion/BeamDirection : kotlin/Enum<com.anatero.cmp.motion/BeamDirection> { // com.anatero.cmp.motion/BeamDirection|null[0]
+    enum entry LeftToRight // com.anatero.cmp.motion/BeamDirection.LeftToRight|null[0]
+    enum entry RightToLeft // com.anatero.cmp.motion/BeamDirection.RightToLeft|null[0]
+
+    final val entries // com.anatero.cmp.motion/BeamDirection.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.anatero.cmp.motion/BeamDirection> // com.anatero.cmp.motion/BeamDirection.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.anatero.cmp.motion/BeamDirection // com.anatero.cmp.motion/BeamDirection.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.anatero.cmp.motion/BeamDirection> // com.anatero.cmp.motion/BeamDirection.values|values#static(){}[0]
+}
+
+final enum class com.anatero.cmp.motion/BeamStyle : kotlin/Enum<com.anatero.cmp.motion/BeamStyle> { // com.anatero.cmp.motion/BeamStyle|null[0]
+    enum entry Large // com.anatero.cmp.motion/BeamStyle.Large|null[0]
+    enum entry Line // com.anatero.cmp.motion/BeamStyle.Line|null[0]
+    enum entry Small // com.anatero.cmp.motion/BeamStyle.Small|null[0]
+
+    final val entries // com.anatero.cmp.motion/BeamStyle.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.anatero.cmp.motion/BeamStyle> // com.anatero.cmp.motion/BeamStyle.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.anatero.cmp.motion/BeamStyle // com.anatero.cmp.motion/BeamStyle.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.anatero.cmp.motion/BeamStyle> // com.anatero.cmp.motion/BeamStyle.values|values#static(){}[0]
+}
+
+final enum class com.anatero.cmp.motion/LoaderShape : kotlin/Enum<com.anatero.cmp.motion/LoaderShape> { // com.anatero.cmp.motion/LoaderShape|null[0]
+    enum entry Circle // com.anatero.cmp.motion/LoaderShape.Circle|null[0]
+    enum entry Shield // com.anatero.cmp.motion/LoaderShape.Shield|null[0]
+    enum entry Star // com.anatero.cmp.motion/LoaderShape.Star|null[0]
+
+    final val entries // com.anatero.cmp.motion/LoaderShape.entries|#static{}entries[0]
+        final fun <get-entries>(): kotlin.enums/EnumEntries<com.anatero.cmp.motion/LoaderShape> // com.anatero.cmp.motion/LoaderShape.entries.<get-entries>|<get-entries>#static(){}[0]
+
+    final fun valueOf(kotlin/String): com.anatero.cmp.motion/LoaderShape // com.anatero.cmp.motion/LoaderShape.valueOf|valueOf#static(kotlin.String){}[0]
+    final fun values(): kotlin/Array<com.anatero.cmp.motion/LoaderShape> // com.anatero.cmp.motion/LoaderShape.values|values#static(){}[0]
+}
+
+sealed interface com.anatero.cmp.motion/BeamShape { // com.anatero.cmp.motion/BeamShape|null[0]
+    final object Companion { // com.anatero.cmp.motion/BeamShape.Companion|null[0]
+        final val capsule // com.anatero.cmp.motion/BeamShape.Companion.capsule|{}capsule[0]
+            final fun <get-capsule>(): com.anatero.cmp.motion/BeamShape // com.anatero.cmp.motion/BeamShape.Companion.capsule.<get-capsule>|<get-capsule>(){}[0]
+        final val circle // com.anatero.cmp.motion/BeamShape.Companion.circle|{}circle[0]
+            final fun <get-circle>(): com.anatero.cmp.motion/BeamShape // com.anatero.cmp.motion/BeamShape.Companion.circle.<get-circle>|<get-circle>(){}[0]
+
+        final fun path(kotlin/Function1<androidx.compose.ui.geometry/Size, androidx.compose.ui.graphics/Path>): com.anatero.cmp.motion/BeamShape // com.anatero.cmp.motion/BeamShape.Companion.path|path(kotlin.Function1<androidx.compose.ui.geometry.Size,androidx.compose.ui.graphics.Path>){}[0]
+        final fun rounded(androidx.compose.ui.unit/Dp): com.anatero.cmp.motion/BeamShape // com.anatero.cmp.motion/BeamShape.Companion.rounded|rounded(androidx.compose.ui.unit.Dp){}[0]
+        final fun rounded(kotlin/Number): com.anatero.cmp.motion/BeamShape // com.anatero.cmp.motion/BeamShape.Companion.rounded|rounded(kotlin.Number){}[0]
+    }
+}
+
+final class com.anatero.cmp.motion/BeamTiming { // com.anatero.cmp.motion/BeamTiming|null[0]
+    constructor <init>(kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ...) // com.anatero.cmp.motion/BeamTiming.<init>|<init>(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+
+    final val fade // com.anatero.cmp.motion/BeamTiming.fade|{}fade[0]
+        final fun <get-fade>(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.fade.<get-fade>|<get-fade>(){}[0]
+    final val lineDuration // com.anatero.cmp.motion/BeamTiming.lineDuration|{}lineDuration[0]
+        final fun <get-lineDuration>(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.lineDuration.<get-lineDuration>|<get-lineDuration>(){}[0]
+    final val rotateDuration // com.anatero.cmp.motion/BeamTiming.rotateDuration|{}rotateDuration[0]
+        final fun <get-rotateDuration>(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.rotateDuration.<get-rotateDuration>|<get-rotateDuration>(){}[0]
+
+    final fun component1(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.component1|component1(){}[0]
+    final fun component2(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.component2|component2(){}[0]
+    final fun component3(): kotlin/Double // com.anatero.cmp.motion/BeamTiming.component3|component3(){}[0]
+    final fun copy(kotlin/Double = ..., kotlin/Double = ..., kotlin/Double = ...): com.anatero.cmp.motion/BeamTiming // com.anatero.cmp.motion/BeamTiming.copy|copy(kotlin.Double;kotlin.Double;kotlin.Double){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.anatero.cmp.motion/BeamTiming.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.anatero.cmp.motion/BeamTiming.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.anatero.cmp.motion/BeamTiming.toString|toString(){}[0]
+}
+
+final class com.anatero.cmp.motion/ShimmerColors { // com.anatero.cmp.motion/ShimmerColors|null[0]
+    constructor <init>(androidx.compose.ui.graphics/Color, androidx.compose.ui.graphics/Color) // com.anatero.cmp.motion/ShimmerColors.<init>|<init>(androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color){}[0]
+
+    final val base // com.anatero.cmp.motion/ShimmerColors.base|{}base[0]
+        final fun <get-base>(): androidx.compose.ui.graphics/Color // com.anatero.cmp.motion/ShimmerColors.base.<get-base>|<get-base>(){}[0]
+    final val shine // com.anatero.cmp.motion/ShimmerColors.shine|{}shine[0]
+        final fun <get-shine>(): androidx.compose.ui.graphics/Color // com.anatero.cmp.motion/ShimmerColors.shine.<get-shine>|<get-shine>(){}[0]
+
+    final fun component1(): androidx.compose.ui.graphics/Color // com.anatero.cmp.motion/ShimmerColors.component1|component1(){}[0]
+    final fun component2(): androidx.compose.ui.graphics/Color // com.anatero.cmp.motion/ShimmerColors.component2|component2(){}[0]
+    final fun copy(androidx.compose.ui.graphics/Color = ..., androidx.compose.ui.graphics/Color = ...): com.anatero.cmp.motion/ShimmerColors // com.anatero.cmp.motion/ShimmerColors.copy|copy(androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color){}[0]
+    final fun equals(kotlin/Any?): kotlin/Boolean // com.anatero.cmp.motion/ShimmerColors.equals|equals(kotlin.Any?){}[0]
+    final fun hashCode(): kotlin/Int // com.anatero.cmp.motion/ShimmerColors.hashCode|hashCode(){}[0]
+    final fun toString(): kotlin/String // com.anatero.cmp.motion/ShimmerColors.toString|toString(){}[0]
+}
+
+final class com.anatero.cmp.motion/ThemeRevealOrigin // com.anatero.cmp.motion/ThemeRevealOrigin|null[0]
+
+final const val com.anatero.cmp.motion/ShimmerCycleMillis // com.anatero.cmp.motion/ShimmerCycleMillis|{}ShimmerCycleMillis[0]
+    final fun <get-ShimmerCycleMillis>(): kotlin/Int // com.anatero.cmp.motion/ShimmerCycleMillis.<get-ShimmerCycleMillis>|<get-ShimmerCycleMillis>(){}[0]
+final const val com.anatero.cmp.motion/ShimmerSweepMillis // com.anatero.cmp.motion/ShimmerSweepMillis|{}ShimmerSweepMillis[0]
+    final fun <get-ShimmerSweepMillis>(): kotlin/Int // com.anatero.cmp.motion/ShimmerSweepMillis.<get-ShimmerSweepMillis>|<get-ShimmerSweepMillis>(){}[0]
+
+final val com.anatero.cmp.motion/LocalBeamSpeed // com.anatero.cmp.motion/LocalBeamSpeed|{}LocalBeamSpeed[0]
+    final fun <get-LocalBeamSpeed>(): androidx.compose.runtime/ProvidableCompositionLocal<kotlin/Double> // com.anatero.cmp.motion/LocalBeamSpeed.<get-LocalBeamSpeed>|<get-LocalBeamSpeed>(){}[0]
+final val com.anatero.cmp.motion/LocalReduceMotion // com.anatero.cmp.motion/LocalReduceMotion|{}LocalReduceMotion[0]
+    final fun <get-LocalReduceMotion>(): androidx.compose.runtime/ProvidableCompositionLocal<kotlin/Boolean> // com.anatero.cmp.motion/LocalReduceMotion.<get-LocalReduceMotion>|<get-LocalReduceMotion>(){}[0]
+final val com.anatero.cmp.motion/LocalShimmerColors // com.anatero.cmp.motion/LocalShimmerColors|{}LocalShimmerColors[0]
+    final fun <get-LocalShimmerColors>(): androidx.compose.runtime/ProvidableCompositionLocal<com.anatero.cmp.motion/ShimmerColors> // com.anatero.cmp.motion/LocalShimmerColors.<get-LocalShimmerColors>|<get-LocalShimmerColors>(){}[0]
+final val com.anatero.cmp.motion/LocalThemeRevealOrigin // com.anatero.cmp.motion/LocalThemeRevealOrigin|{}LocalThemeRevealOrigin[0]
+    final fun <get-LocalThemeRevealOrigin>(): androidx.compose.runtime/ProvidableCompositionLocal<com.anatero.cmp.motion/ThemeRevealOrigin?> // com.anatero.cmp.motion/LocalThemeRevealOrigin.<get-LocalThemeRevealOrigin>|<get-LocalThemeRevealOrigin>(){}[0]
+final val com.anatero.cmp.motion/auroraBeam // com.anatero.cmp.motion/auroraBeam|{}auroraBeam[0]
+    final fun <get-auroraBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/auroraBeam.<get-auroraBeam>|<get-auroraBeam>(){}[0]
+final val com.anatero.cmp.motion/colorfulBeam // com.anatero.cmp.motion/colorfulBeam|{}colorfulBeam[0]
+    final fun <get-colorfulBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/colorfulBeam.<get-colorfulBeam>|<get-colorfulBeam>(){}[0]
+final val com.anatero.cmp.motion/com_anatero_cmp_motion_BeamTiming$stableprop // com.anatero.cmp.motion/com_anatero_cmp_motion_BeamTiming$stableprop|#static{}com_anatero_cmp_motion_BeamTiming$stableprop[0]
+final val com.anatero.cmp.motion/com_anatero_cmp_motion_ShimmerColors$stableprop // com.anatero.cmp.motion/com_anatero_cmp_motion_ShimmerColors$stableprop|#static{}com_anatero_cmp_motion_ShimmerColors$stableprop[0]
+final val com.anatero.cmp.motion/com_anatero_cmp_motion_ThemeRevealOrigin$stableprop // com.anatero.cmp.motion/com_anatero_cmp_motion_ThemeRevealOrigin$stableprop|#static{}com_anatero_cmp_motion_ThemeRevealOrigin$stableprop[0]
+final val com.anatero.cmp.motion/monoBeam // com.anatero.cmp.motion/monoBeam|{}monoBeam[0]
+    final fun <get-monoBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/monoBeam.<get-monoBeam>|<get-monoBeam>(){}[0]
+final val com.anatero.cmp.motion/neonBeam // com.anatero.cmp.motion/neonBeam|{}neonBeam[0]
+    final fun <get-neonBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/neonBeam.<get-neonBeam>|<get-neonBeam>(){}[0]
+final val com.anatero.cmp.motion/silverBeam // com.anatero.cmp.motion/silverBeam|{}silverBeam[0]
+    final fun <get-silverBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/silverBeam.<get-silverBeam>|<get-silverBeam>(){}[0]
+final val com.anatero.cmp.motion/spectrumBeam // com.anatero.cmp.motion/spectrumBeam|{}spectrumBeam[0]
+    final fun <get-spectrumBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/spectrumBeam.<get-spectrumBeam>|<get-spectrumBeam>(){}[0]
+final val com.anatero.cmp.motion/sunsetBeam // com.anatero.cmp.motion/sunsetBeam|{}sunsetBeam[0]
+    final fun <get-sunsetBeam>(): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/sunsetBeam.<get-sunsetBeam>|<get-sunsetBeam>(){}[0]
+
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.motion/borderBeam(com.anatero.cmp.motion/BeamShape = ..., com.anatero.cmp.motion/BeamStyle = ..., com.anatero.cmp.motion/BeamDirection = ..., kotlin/Boolean = ..., kotlin.collections/List<androidx.compose.ui.graphics/Color> = ..., kotlin/Double = ..., com.anatero.cmp.motion/BeamTiming = ..., kotlin/Double? = ..., kotlin/Float? = ...): androidx.compose.ui/Modifier // com.anatero.cmp.motion/borderBeam|borderBeam@androidx.compose.ui.Modifier(com.anatero.cmp.motion.BeamShape;com.anatero.cmp.motion.BeamStyle;com.anatero.cmp.motion.BeamDirection;kotlin.Boolean;kotlin.collections.List<androidx.compose.ui.graphics.Color>;kotlin.Double;com.anatero.cmp.motion.BeamTiming;kotlin.Double?;kotlin.Float?){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.motion/shimmer(androidx.compose.ui.graphics/Shape = ...): androidx.compose.ui/Modifier // com.anatero.cmp.motion/shimmer|shimmer@androidx.compose.ui.Modifier(androidx.compose.ui.graphics.Shape){}[0]
+final fun (androidx.compose.ui/Modifier).com.anatero.cmp.motion/themeRevealOrigin(com.anatero.cmp.motion/ThemeRevealOrigin?): androidx.compose.ui/Modifier // com.anatero.cmp.motion/themeRevealOrigin|themeRevealOrigin@androidx.compose.ui.Modifier(com.anatero.cmp.motion.ThemeRevealOrigin?){}[0]
+final fun (com.anatero.cmp.motion/LoaderShape).com.anatero.cmp.motion/outline(androidx.compose.ui.geometry/Size): androidx.compose.ui.graphics/Path // com.anatero.cmp.motion/outline|outline@com.anatero.cmp.motion.LoaderShape(androidx.compose.ui.geometry.Size){}[0]
+final fun com.anatero.cmp.motion/BeamSpeed(kotlin/Double, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int) // com.anatero.cmp.motion/BeamSpeed|BeamSpeed(kotlin.Double;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/BorderBeam(androidx.compose.ui/Modifier?, com.anatero.cmp.motion/BeamShape?, com.anatero.cmp.motion/BeamDirection?, kotlin/Boolean, kotlin.collections/List<androidx.compose.ui.graphics/Color>?, kotlin/Double, com.anatero.cmp.motion/BeamTiming?, kotlin/Double?, androidx.compose.ui.graphics/Color?, androidx.compose.ui.graphics/Color, kotlin/Function3<androidx.compose.foundation.layout/BoxScope, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.anatero.cmp.motion/BorderBeam|BorderBeam(androidx.compose.ui.Modifier?;com.anatero.cmp.motion.BeamShape?;com.anatero.cmp.motion.BeamDirection?;kotlin.Boolean;kotlin.collections.List<androidx.compose.ui.graphics.Color>?;kotlin.Double;com.anatero.cmp.motion.BeamTiming?;kotlin.Double?;androidx.compose.ui.graphics.Color?;androidx.compose.ui.graphics.Color;kotlin.Function3<androidx.compose.foundation.layout.BoxScope,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/BorderBeam(com.anatero.cmp.motion/BeamStyle, androidx.compose.ui/Modifier?, com.anatero.cmp.motion/BeamShape?, com.anatero.cmp.motion/BeamDirection?, kotlin/Boolean, kotlin.collections/List<androidx.compose.ui.graphics/Color>?, kotlin/Double, com.anatero.cmp.motion/BeamTiming?, kotlin/Double?, androidx.compose.ui.graphics/Color?, androidx.compose.ui.graphics/Color, kotlin/Function3<androidx.compose.foundation.layout/BoxScope, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int, kotlin/Int) // com.anatero.cmp.motion/BorderBeam|BorderBeam(com.anatero.cmp.motion.BeamStyle;androidx.compose.ui.Modifier?;com.anatero.cmp.motion.BeamShape?;com.anatero.cmp.motion.BeamDirection?;kotlin.Boolean;kotlin.collections.List<androidx.compose.ui.graphics.Color>?;kotlin.Double;com.anatero.cmp.motion.BeamTiming?;kotlin.Double?;androidx.compose.ui.graphics.Color?;androidx.compose.ui.graphics.Color;kotlin.Function3<androidx.compose.foundation.layout.BoxScope,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/ShapeLoader(androidx.compose.ui/Modifier?, com.anatero.cmp.motion/LoaderShape?, androidx.compose.ui.graphics/Color, androidx.compose.ui.graphics/Color, androidx.compose.ui.graphics/Color, androidx.compose.ui.unit/Dp, kotlin/Int, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.anatero.cmp.motion/ShapeLoader|ShapeLoader(androidx.compose.ui.Modifier?;com.anatero.cmp.motion.LoaderShape?;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.graphics.Color;androidx.compose.ui.unit.Dp;kotlin.Int;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/ShimmerHost(androidx.compose.ui/Modifier?, kotlin/Function3<androidx.compose.foundation.layout/BoxScope, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.anatero.cmp.motion/ShimmerHost|ShimmerHost(androidx.compose.ui.Modifier?;kotlin.Function3<androidx.compose.foundation.layout.BoxScope,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/ThemeReveal(kotlin/Boolean, androidx.compose.ui/Modifier?, kotlin/Function3<kotlin/Boolean, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.anatero.cmp.motion/ThemeReveal|ThemeReveal(kotlin.Boolean;androidx.compose.ui.Modifier?;kotlin.Function3<kotlin.Boolean,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.motion/com_anatero_cmp_motion_BeamTiming$stableprop_getter(): kotlin/Int // com.anatero.cmp.motion/com_anatero_cmp_motion_BeamTiming$stableprop_getter|com_anatero_cmp_motion_BeamTiming$stableprop_getter(){}[0]
+final fun com.anatero.cmp.motion/com_anatero_cmp_motion_ShimmerColors$stableprop_getter(): kotlin/Int // com.anatero.cmp.motion/com_anatero_cmp_motion_ShimmerColors$stableprop_getter|com_anatero_cmp_motion_ShimmerColors$stableprop_getter(){}[0]
+final fun com.anatero.cmp.motion/com_anatero_cmp_motion_ThemeRevealOrigin$stableprop_getter(): kotlin/Int // com.anatero.cmp.motion/com_anatero_cmp_motion_ThemeRevealOrigin$stableprop_getter|com_anatero_cmp_motion_ThemeRevealOrigin$stableprop_getter(){}[0]
+final fun com.anatero.cmp.motion/singleColorBeam(androidx.compose.ui.graphics/Color): kotlin.collections/List<androidx.compose.ui.graphics/Color> // com.anatero.cmp.motion/singleColorBeam|singleColorBeam(androidx.compose.ui.graphics.Color){}[0]
+final fun com.anatero.cmp.motion/systemReducesMotion(androidx.compose.runtime/Composer?, kotlin/Int): kotlin/Boolean // com.anatero.cmp.motion/systemReducesMotion|systemReducesMotion(androidx.compose.runtime.Composer?;kotlin.Int){}[0]

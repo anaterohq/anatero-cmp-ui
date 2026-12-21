@@ -1,0 +1,12 @@
+// Klib ABI Dump
+// Targets: [iosArm64, iosSimulatorArm64, wasmJs]
+// Rendering settings:
+// - Signature version: 2
+// - Show manifest properties: true
+// - Show declarations: true
+
+// Library unique name: <com.anatero.cmp:fluid>
+final fun <#A: kotlin/Any?> com.anatero.cmp.fluid/FluidGrid(kotlin.collections/List<#A>, kotlin/Function1<#A, kotlin/Any>, kotlin/Function1<androidx.compose.ui.unit/Dp, kotlin/Int>, androidx.compose.ui/Modifier?, androidx.compose.ui.unit/Dp, kotlin/Function3<#A, androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.anatero.cmp.fluid/FluidGrid|FluidGrid(kotlin.collections.List<0:0>;kotlin.Function1<0:0,kotlin.Any>;kotlin.Function1<androidx.compose.ui.unit.Dp,kotlin.Int>;androidx.compose.ui.Modifier?;androidx.compose.ui.unit.Dp;kotlin.Function3<0:0,androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){0§<kotlin.Any?>}[0]
+final fun <#A: kotlin/Any?> com.anatero.cmp.fluid/fluidSpec(): androidx.compose.animation.core/FiniteAnimationSpec<#A> // com.anatero.cmp.fluid/fluidSpec|fluidSpec(){0§<kotlin.Any?>}[0]
+final fun com.anatero.cmp.fluid/FluidSplit(androidx.compose.ui.unit/Dp, androidx.compose.ui/Modifier?, androidx.compose.ui.unit/Dp, kotlin/Float, kotlin/Float, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, kotlin/Function2<androidx.compose.runtime/Composer, kotlin/Int, kotlin/Unit>, androidx.compose.runtime/Composer?, kotlin/Int, kotlin/Int) // com.anatero.cmp.fluid/FluidSplit|FluidSplit(androidx.compose.ui.unit.Dp;androidx.compose.ui.Modifier?;androidx.compose.ui.unit.Dp;kotlin.Float;kotlin.Float;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;kotlin.Function2<androidx.compose.runtime.Composer,kotlin.Int,kotlin.Unit>;androidx.compose.runtime.Composer?;kotlin.Int;kotlin.Int){}[0]
+final fun com.anatero.cmp.fluid/adaptiveColumns(androidx.compose.ui.unit/Dp, androidx.compose.ui.unit/Dp = ...): kotlin/Function1<androidx.compose.ui.unit/Dp, kotlin/Int> // com.anatero.cmp.fluid/adaptiveColumns|adaptiveColumns(androidx.compose.ui.unit.Dp;androidx.compose.ui.unit.Dp){}[0]
